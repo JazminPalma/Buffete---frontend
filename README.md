@@ -189,17 +189,6 @@ npm run lint:fix     # Corregir errores automáticamente
 npm run type-check   # Verificar tipos TypeScript
 ```
 
-## 🌟 Próximas Funcionalidades
-
-- [ ] **📊 Analytics Avanzados**: Métricas detalladas del bufete
-- [ ] **🔔 Notificaciones Push**: Alertas en tiempo real
-- [ ] **📧 Sistema de Emails**: Comunicación automatizada
-- [ ] **💾 Exportación de Datos**: PDF, Excel, Word
-- [ ] **🔍 Búsqueda Avanzada**: Filtros complejos
-- [ ] **📱 App Móvil**: React Native companion
-- [ ] **🤖 Chat IA**: Asistente legal inteligente
-- [ ] **📋 Templates**: Plantillas de documentos legales
-
 ## 🤝 Contribución
 
 1. Fork el proyecto
@@ -212,25 +201,4 @@ npm run type-check   # Verificar tipos TypeScript
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
-## 👥 Equipo de Desarrollo
 
-- **Eduardo Valladares** - Desarrollador Full-Stack Principal
-- **UNAH** - Universidad Nacional Autónoma de Honduras
-
-## 📞 Soporte
-
-Para soporte técnico o consultas:
-- 📧 Email: eduardo.valladares@unah.hn
-- 🐛 Issues: [GitHub Issues](https://github.com/EduardoVal3/buffet-app/issues)
-
----
-
-### 🎯 Estado del Proyecto: ✅ COMPLETADO
-
-**Última Actualización:** Enero 2025  
-**Versión:** 1.0.0  
-**Estado:** Producción Ready
-
----
-
-*Desarrollado con ❤️ para la transformación digital del sector legal hondureño*
